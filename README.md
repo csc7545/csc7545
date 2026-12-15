@@ -16,7 +16,7 @@ Flutter로 프로덕션 모바일 앱과 실시간 멀티플레이 게임을 만
 
 ## Highlights
 
-- **MAU 150K+** — 메이플스토리 캐릭터 검색 서비스 [츄츄지지(chuchu.gg)](https://chuchu.gg)를 2인 팀으로 개발·운영
+- **~100K MAU** — 메이플스토리 캐릭터 검색 서비스 [츄츄지지(chuchu.gg)](https://chuchu.gg)를 2인 팀으로 개발·운영
 - **실시간 PvP** — Flutter · Flame · WebRTC로 만든 탑다운 슈터 [GunArena.io](https://gun-arena-io.web.app)
 - **프로덕션 게임** — 로완에서 인지훈련 게임 **SuperbrainH**를 Flutter · Flame으로 개발
 
@@ -27,7 +27,7 @@ Flutter 기반 모바일 앱 개발.
 
 **Flutter / Flame Developer · 로완 (Rowan Inc.)** `2024.09 – 2026.08`
 인지훈련 게임 **SuperbrainH** 등 인터랙티브 콘텐츠를 Flutter · Flame으로 프로덕션 개발했습니다.
-이 기간의 작업 대부분은 회사 계정 [@SeongChanRowan](https://github.com/SeongChanRowan)에 있습니다.
+이 기간의 작업 대부분은 회사 계정(@SeongChanRowan)에 있습니다.
 
 **IT Product Team · 소프트웨어팩토리(주)** `2022.05 – 2023.12`
 
@@ -35,7 +35,7 @@ Flutter 기반 모바일 앱 개발.
 
 ### 츄츄지지 · chuchu.gg
 
-메이플스토리 오픈 API 기반 캐릭터 검색·통계 웹 서비스. 캐릭터 조회, 직업 통계, 큐브·스타포스 히스토리, 코디 시뮬레이터를 제공했고, 월 활성 사용자 15만 명 이상이 사용했습니다.
+메이플스토리 오픈 API 기반 캐릭터 검색·통계 웹 서비스. 캐릭터 조회, 직업 통계, 큐브·스타포스 히스토리, 코디 시뮬레이터를 제공했고, 월 활성 사용자 10만 명 수준이 사용했습니다.
 2인 팀으로 한동안 직접 개발·운영했습니다.
 
 `Next.js` `AWS` `MongoDB` · [chuchu.gg](https://chuchu.gg)
